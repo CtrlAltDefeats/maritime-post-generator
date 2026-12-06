@@ -1,38 +1,143 @@
 {
-  "scraped_at": "2026-12-05T15:16:53.676546Z",
+  "scraped_at": "2026-12-06T15:19:46.157925Z",
   "count": 200,
   "data": [
     {
-      "name": "STORMBREKER",
-      "imo": "9384502",
+      "name": "STAR MARILENA",
+      "imo": "9507520",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "SUDETY",
+      "imo": "9582518",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "GLOBAL STAR",
+      "imo": "9437830",
+      "flag": "sg",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "YASA VENUS",
+      "imo": "9848118",
       "flag": "mh",
-      "date": "2026-11-29T14:02:06",
+      "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
     {
-      "name": "JIN YANG GUAN",
-      "imo": "8747654",
+      "name": "JULIA",
+      "imo": "9820702",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "TASCO AMATA",
+      "imo": "9279680",
+      "flag": "th",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "XIN JI 6",
+      "imo": "1026099",
       "flag": "pa",
-      "date": "2026-11-29T14:02:06",
+      "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
     {
-      "name": "IANTHE",
-      "imo": "9438779",
-      "flag": "gr",
-      "date": "2026-11-29T14:02:06",
+      "name": "MV AVILA",
+      "imo": "9492098",
+      "flag": "mh",
+      "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
     {
-      "name": "HANUMAN",
-      "imo": "9295048",
+      "name": "CIC ROLACO",
+      "imo": "9567116",
+      "flag": "mh",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "NGS FAITH",
+      "imo": "9350056",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "KIFUNE",
+      "imo": "9892949",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "NECO LINE 01",
+      "imo": "1059979",
       "flag": "sl",
-      "date": "2026-11-29T14:02:06",
+      "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
     {
-      "name": "EVER BAND",
-      "imo": "9440966",
+      "name": "NORD MANILA",
+      "imo": "1100792",
+      "flag": "sg",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "CHAMPION ENDURANCE",
+      "imo": "9288813",
+      "flag": "mh",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "SAN FRANCISCO",
+      "imo": "9225615",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "PVT DIAMOND",
+      "imo": "9438640",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "YU CHANG",
+      "imo": "8358063",
+      "flag": "gw",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "DM CONDOR",
+      "imo": "9441659",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "LOUISE I",
+      "imo": "9290323",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "CETUS",
+      "imo": "9276482",
       "flag": "mh",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
@@ -45,15 +150,8 @@
       "source_url": ""
     },
     {
-      "name": "SAMUDA",
-      "imo": "9327102",
-      "flag": "bd",
-      "date": "2026-11-29T14:02:06",
-      "source_url": ""
-    },
-    {
-      "name": "SAND",
-      "imo": "9379612",
+      "name": "GOLDEN VALLEY",
+      "imo": "1019759",
       "flag": "pa",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
@@ -66,8 +164,8 @@
       "source_url": ""
     },
     {
-      "name": "GOLDEN VALLEY",
-      "imo": "1019759",
+      "name": "JIN YANG GUAN",
+      "imo": "8747654",
       "flag": "pa",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
@@ -80,9 +178,16 @@
       "source_url": ""
     },
     {
-      "name": "CETUS",
-      "imo": "9276482",
-      "flag": "mh",
+      "name": "SAMUDA",
+      "imo": "9327102",
+      "flag": "bd",
+      "date": "2026-11-29T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "HANUMAN",
+      "imo": "9295048",
+      "flag": "sl",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
     },
@@ -90,6 +195,27 @@
       "name": "TAHA 11",
       "imo": "1204495",
       "flag": "st",
+      "date": "2026-11-29T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "EVER BAND",
+      "imo": "9440966",
+      "flag": "mh",
+      "date": "2026-11-29T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "IANTHE",
+      "imo": "9438779",
+      "flag": "gr",
+      "date": "2026-11-29T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "SAND",
+      "imo": "9379612",
+      "flag": "pa",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
     },
@@ -468,13 +594,6 @@
       "name": "UDE NOAH",
       "imo": "1100730",
       "flag": "pa",
-      "date": "2026-11-02T18:28:59",
-      "source_url": ""
-    },
-    {
-      "name": "GRAECIA NAUTICA",
-      "imo": "9689823",
-      "flag": "cy",
       "date": "2026-11-02T18:28:59",
       "source_url": ""
     },
@@ -1281,125 +1400,6 @@
       "imo": "9222546",
       "flag": "pa",
       "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "GLORIA CONFIDENCE",
-      "imo": "9883376",
-      "flag": "lr",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "PETER S",
-      "imo": "9601912",
-      "flag": "lr",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "CAPE ISLAND",
-      "imo": "9277711",
-      "flag": "cy",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "TY LUCKY",
-      "imo": "1083102",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "NEW DOLPHIN",
-      "imo": "9454137",
-      "flag": "bz",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "LMZ ATLAS",
-      "imo": "9850018",
-      "flag": "cy",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "STAR CHARIS",
-      "imo": "9615418",
-      "flag": "lr",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "MSC PINA",
-      "imo": "9339272",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "AC SPLENDOR",
-      "imo": "9288239",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "CM LAURENCIA",
-      "imo": "9316880",
-      "flag": "id",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "MAERSK JAKARTA",
-      "imo": "9865881",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "PARANDOWSKI",
-      "imo": "9432139",
-      "flag": "lr",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "ARTHGALLO",
-      "imo": "9207716",
-      "flag": "ck",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "SEA SPIRIT",
-      "imo": "9345829",
-      "flag": "cy",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "RICH GLORY",
-      "imo": "9324629",
-      "flag": "mt",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "HONG CHENG YUN 902",
-      "imo": "1195852",
-      "flag": "st",
-      "date": "2026-09-06T14:19:15",
-      "source_url": ""
-    },
-    {
-      "name": "LIGERA",
-      "imo": "9237072",
-      "flag": "dj",
-      "date": "2026-09-06T14:19:15",
       "source_url": ""
     }
   ]
