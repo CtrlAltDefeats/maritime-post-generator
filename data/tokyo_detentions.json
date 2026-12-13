@@ -1,7 +1,196 @@
 {
-  "scraped_at": "2026-12-12T21:41:32.027071Z",
+  "scraped_at": "2026-12-13T20:59:05.819808Z",
   "count": 200,
   "data": [
+    {
+      "name": "NDOME I",
+      "imo": "7319759",
+      "flag": "hn",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "HENG DA 7",
+      "imo": "8360482",
+      "flag": "st",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "MSC PALAK",
+      "imo": "9735206",
+      "flag": "pt",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "KENJI",
+      "imo": "9626845",
+      "flag": "kn",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "INCRES",
+      "imo": "9833371",
+      "flag": "mh",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "SAPHIRE SHINE",
+      "imo": "9384198",
+      "flag": "lr",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "GLOBE CLEOPATRA",
+      "imo": "9403085",
+      "flag": "mh",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "MOKSHA",
+      "imo": "9622930",
+      "flag": "bb",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "KMTC DAMMAM",
+      "imo": "9997490",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "XIN BO YUAN 89",
+      "imo": "1145792",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "ASTORIA",
+      "imo": "9663635",
+      "flag": "lr",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "CAPE MIRON",
+      "imo": "9545168",
+      "flag": "lr",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "DORO",
+      "imo": "9492397",
+      "flag": "lr",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "NOIR PEARL",
+      "imo": "9523897",
+      "flag": "mh",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "HONG XIN",
+      "imo": "9094468",
+      "flag": "jm",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "FENG HAI 89",
+      "imo": "1213458",
+      "flag": "st",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "TORM LENE",
+      "imo": "9390769",
+      "flag": "dk",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "GREEN ATLANTIC",
+      "imo": "9371141",
+      "flag": "pw",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "RIVER MAS",
+      "imo": "9228617",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "KOMERI 1",
+      "imo": "9985899",
+      "flag": "kr",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "CEY PERA",
+      "imo": "1198608",
+      "flag": "pw",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "MING XI CHANG YANG",
+      "imo": "9494151",
+      "flag": "mh",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "PRT ACE",
+      "imo": "9713466",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "SHENG FAN 6",
+      "imo": "9616943",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "XIANG YANG",
+      "imo": "9300362",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "ZONDA",
+      "imo": "9476484",
+      "flag": "pa",
+      "date": "2026-12-13T14:02:04",
+      "source_url": ""
+    },
+    {
+      "name": "KIFUNE",
+      "imo": "9892949",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
     {
       "name": "STAR MARILENA",
       "imo": "9507520",
@@ -10,22 +199,15 @@
       "source_url": ""
     },
     {
-      "name": "SUDETY",
-      "imo": "9582518",
-      "flag": "lr",
+      "name": "LOUISE I",
+      "imo": "9290323",
+      "flag": "pa",
       "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
     {
-      "name": "GLOBAL STAR",
-      "imo": "9437830",
-      "flag": "sg",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "YASA VENUS",
-      "imo": "9848118",
+      "name": "CIC ROLACO",
+      "imo": "9567116",
       "flag": "mh",
       "date": "2026-12-06T14:02:05",
       "source_url": ""
@@ -38,9 +220,37 @@
       "source_url": ""
     },
     {
-      "name": "TASCO AMATA",
-      "imo": "9279680",
-      "flag": "th",
+      "name": "SUDETY",
+      "imo": "9582518",
+      "flag": "lr",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "DM CONDOR",
+      "imo": "9441659",
+      "flag": "pa",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "YASA VENUS",
+      "imo": "9848118",
+      "flag": "mh",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "NORD MANILA",
+      "imo": "1100792",
+      "flag": "sg",
+      "date": "2026-12-06T14:02:05",
+      "source_url": ""
+    },
+    {
+      "name": "PVT DIAMOND",
+      "imo": "9438640",
+      "flag": "pa",
       "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
@@ -52,44 +262,9 @@
       "source_url": ""
     },
     {
-      "name": "MV AVILA",
-      "imo": "9492098",
-      "flag": "mh",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "CIC ROLACO",
-      "imo": "9567116",
-      "flag": "mh",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "NGS FAITH",
-      "imo": "9350056",
-      "flag": "lr",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "KIFUNE",
-      "imo": "9892949",
-      "flag": "pa",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "NECO LINE 01",
-      "imo": "1059979",
-      "flag": "sl",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "NORD MANILA",
-      "imo": "1100792",
-      "flag": "sg",
+      "name": "TASCO AMATA",
+      "imo": "9279680",
+      "flag": "th",
       "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
@@ -108,30 +283,9 @@
       "source_url": ""
     },
     {
-      "name": "PVT DIAMOND",
-      "imo": "9438640",
-      "flag": "pa",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "YU CHANG",
-      "imo": "8358063",
-      "flag": "gw",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "DM CONDOR",
-      "imo": "9441659",
-      "flag": "pa",
-      "date": "2026-12-06T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "LOUISE I",
-      "imo": "9290323",
-      "flag": "pa",
+      "name": "MV AVILA",
+      "imo": "9492098",
+      "flag": "mh",
       "date": "2026-12-06T14:02:05",
       "source_url": ""
     },
@@ -199,16 +353,16 @@
       "source_url": ""
     },
     {
-      "name": "EVER BAND",
-      "imo": "9440966",
-      "flag": "mh",
+      "name": "IANTHE",
+      "imo": "9438779",
+      "flag": "gr",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
     },
     {
-      "name": "IANTHE",
-      "imo": "9438779",
-      "flag": "gr",
+      "name": "EVER BAND",
+      "imo": "9440966",
+      "flag": "mh",
       "date": "2026-11-29T14:02:06",
       "source_url": ""
     },
@@ -1246,160 +1400,6 @@
       "imo": "1080605",
       "flag": "pa",
       "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "DALI",
-      "imo": "9279874",
-      "flag": "bb",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "BLUEBIRD ARROW",
-      "imo": "9635377",
-      "flag": "mh",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "VALKYRIE",
-      "imo": "9869588",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "SCORPIO II",
-      "imo": "9507843",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "MSC ARINA",
-      "imo": "9839284",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "GLOBAL NOVA",
-      "imo": "9618630",
-      "flag": "mh",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "NAVIOS SOL",
-      "imo": "9545170",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "BAM STAR",
-      "imo": "9145982",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "KMTC OSAKA",
-      "imo": "9848883",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "ATLANTIC ONYX",
-      "imo": "1078274",
-      "flag": "lr",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "CELINA",
-      "imo": "9591428",
-      "flag": "lr",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "NSG HONOR",
-      "imo": "9453248",
-      "flag": "lr",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "DEFENDER",
-      "imo": "9949663",
-      "flag": "mh",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "NEW ACTIVITY",
-      "imo": "9361524",
-      "flag": "lr",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "SANTA VIOLA",
-      "imo": "9295373",
-      "flag": "mt",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "KMTC PENANG",
-      "imo": "9821093",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "BUENA ESPERANZA",
-      "imo": "9643960",
-      "flag": "pa",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "PIONEER OCEAN",
-      "imo": "9265926",
-      "flag": "bs",
-      "date": "2026-09-20T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "COSMO GLORIA",
-      "imo": "9898993",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "MSC IKARIA VI",
-      "imo": "9261449",
-      "flag": "lr",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "SHENG HONG 12",
-      "imo": "1062964",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
-      "source_url": ""
-    },
-    {
-      "name": "UNIVERSE HARMONY",
-      "imo": "9222546",
-      "flag": "pa",
-      "date": "2026-09-13T14:02:01",
       "source_url": ""
     }
   ]
