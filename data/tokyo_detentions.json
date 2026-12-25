@@ -1,7 +1,112 @@
 {
-  "scraped_at": "2026-12-24T13:22:23.903759Z",
+  "scraped_at": "2026-12-25T13:10:30.397315Z",
   "count": 200,
   "data": [
+    {
+      "name": "OCEAN ARTEMIS",
+      "imo": "9534987",
+      "flag": "hk",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "LYNUX PASSION",
+      "imo": "9723203",
+      "flag": "lr",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "21 HONOR",
+      "imo": "9495363",
+      "flag": "sg",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "SWIFT YANGZHOU",
+      "imo": "9502611",
+      "flag": "lr",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "MSC SOLA",
+      "imo": "9401104",
+      "flag": "pa",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "NAN HAI ZHI YUAN",
+      "imo": "1161186",
+      "flag": "pa",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "ATHENA I",
+      "imo": "9275361",
+      "flag": "lr",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "BUENA ALBA",
+      "imo": "9643972",
+      "flag": "pa",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "CLIPPER ERIS",
+      "imo": "9834727",
+      "flag": "no",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "HEDWIG OLDENDORFF",
+      "imo": "9742728",
+      "flag": "pt",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "JIN ZHAO 25",
+      "imo": "1082988",
+      "flag": "pa",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "BBC FELIX",
+      "imo": "1060497",
+      "flag": "pt",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "SEA NOVA",
+      "imo": "9734719",
+      "flag": "lr",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "STAR PHECDA",
+      "imo": "9253882",
+      "flag": "ag",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
+    {
+      "name": "NIKATOR",
+      "imo": "9544372",
+      "flag": "ag",
+      "date": "2026-12-24T13:42:39",
+      "source_url": ""
+    },
     {
       "name": "VENUS LEADER",
       "imo": "9392341",
@@ -10,10 +115,10 @@
       "source_url": ""
     },
     {
-      "name": "GOLDEN ORCHID",
-      "imo": "9486178",
-      "flag": "lr",
-      "date": "2026-12-20T14:02:05",
+      "name": "ELEGANT TERN",
+      "imo": "1044156",
+      "flag": "mh",
+      "date": "2026-12-18T15:39:22",
       "source_url": ""
     },
     {
@@ -27,6 +132,13 @@
       "name": "OCEAN AZALEA",
       "imo": "9737357",
       "flag": "lr",
+      "date": "2026-12-18T15:39:22",
+      "source_url": ""
+    },
+    {
+      "name": "UNIWELL",
+      "imo": "9309643",
+      "flag": "pa",
       "date": "2026-12-18T15:39:22",
       "source_url": ""
     },
@@ -45,23 +157,16 @@
       "source_url": ""
     },
     {
+      "name": "YASA TEAM",
+      "imo": "9591313",
+      "flag": "mh",
+      "date": "2026-12-18T15:39:22",
+      "source_url": ""
+    },
+    {
       "name": "KAPADOKYA",
       "imo": "9268083",
       "flag": "bb",
-      "date": "2026-12-18T15:39:22",
-      "source_url": ""
-    },
-    {
-      "name": "CAPE JASMINE",
-      "imo": "9538751",
-      "flag": "za",
-      "date": "2026-12-18T15:39:22",
-      "source_url": ""
-    },
-    {
-      "name": "ELEGANT TERN",
-      "imo": "1044156",
-      "flag": "mh",
       "date": "2026-12-18T15:39:22",
       "source_url": ""
     },
@@ -73,23 +178,9 @@
       "source_url": ""
     },
     {
-      "name": "GRAND CONCORD",
-      "imo": "9624639",
-      "flag": "pa",
-      "date": "2026-12-18T15:39:22",
-      "source_url": ""
-    },
-    {
       "name": "CHARM C",
       "imo": "9383259",
       "flag": "lr",
-      "date": "2026-12-18T15:39:22",
-      "source_url": ""
-    },
-    {
-      "name": "YASA TEAM",
-      "imo": "9591313",
-      "flag": "mh",
       "date": "2026-12-18T15:39:22",
       "source_url": ""
     },
@@ -101,8 +192,15 @@
       "source_url": ""
     },
     {
-      "name": "UNIWELL",
-      "imo": "9309643",
+      "name": "CAPE JASMINE",
+      "imo": "9538751",
+      "flag": "za",
+      "date": "2026-12-18T15:39:22",
+      "source_url": ""
+    },
+    {
+      "name": "GRAND CONCORD",
+      "imo": "9624639",
       "flag": "pa",
       "date": "2026-12-18T15:39:22",
       "source_url": ""
@@ -1302,104 +1400,6 @@
       "imo": "9370812",
       "flag": "pa",
       "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "ULTRA QUALITY",
-      "imo": "9866524",
-      "flag": "lr",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "ULTRA LEOPARD",
-      "imo": "9758428",
-      "flag": "pa",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "ISLAND",
-      "imo": "9392432",
-      "flag": "mh",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "UNO",
-      "imo": "9423267",
-      "flag": "mt",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "DYNAWAY BRAVER",
-      "imo": "1131088",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "AGIA DOXA",
-      "imo": "9467976",
-      "flag": "lr",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "ARIS LUCKY",
-      "imo": "9237216",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "MSC DANIT",
-      "imo": "9404649",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "SHORYU 1",
-      "imo": "8998540",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "DREADNOUGHT",
-      "imo": "9155664",
-      "flag": "mn",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "VELOS TANZANITE",
-      "imo": "9650793",
-      "flag": "mh",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "RICH FORCE",
-      "imo": "8357978",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "KIRAN EUROPE",
-      "imo": "9491197",
-      "flag": "tr",
-      "date": "2026-09-27T14:05:23",
-      "source_url": ""
-    },
-    {
-      "name": "MCC YANGON",
-      "imo": "9823754",
-      "flag": "pa",
-      "date": "2026-09-27T14:05:23",
       "source_url": ""
     }
   ]
