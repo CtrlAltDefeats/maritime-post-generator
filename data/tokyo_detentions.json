@@ -1,7 +1,49 @@
 {
-  "scraped_at": "2026-12-27T12:45:26.019845Z",
+  "scraped_at": "2026-12-28T15:43:51.903863Z",
   "count": 200,
   "data": [
+    {
+      "name": "TC SAMILAR",
+      "imo": "1120924",
+      "flag": "vn",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "HUI HANG HAI GONG",
+      "imo": "1215755",
+      "flag": "gw",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "CRANE STELLA",
+      "imo": "9855680",
+      "flag": "pa",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "XI LONG 19",
+      "imo": "9699440",
+      "flag": "mh",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "GML PIONEER",
+      "imo": "9978717",
+      "flag": "pa",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
+    {
+      "name": "SCHUMI 9",
+      "imo": "9245081",
+      "flag": "th",
+      "date": "2026-12-27T14:02:06",
+      "source_url": ""
+    },
     {
       "name": "OCEAN ARTEMIS",
       "imo": "9534987",
@@ -1358,48 +1400,6 @@
       "imo": "9782314",
       "flag": "mh",
       "date": "2026-10-11T14:02:04",
-      "source_url": ""
-    },
-    {
-      "name": "FORTUNE RICH",
-      "imo": "1073200",
-      "flag": "pa",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "BELLE ARIES",
-      "imo": "9313204",
-      "flag": "pa",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "INLACO HARMONY",
-      "imo": "9658795",
-      "flag": "pa",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "JABAL SHAMS",
-      "imo": "1202318",
-      "flag": "tz",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "ZHONG HENG HAI",
-      "imo": "1185211",
-      "flag": "st",
-      "date": "2026-10-04T14:02:05",
-      "source_url": ""
-    },
-    {
-      "name": "ANEMONA",
-      "imo": "9370812",
-      "flag": "pa",
-      "date": "2026-10-04T14:02:05",
       "source_url": ""
     }
   ]
